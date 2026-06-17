@@ -1,0 +1,35 @@
+.footer {
+    background: #278f3c;
+    height: 50dvh;
+}
+
+.contact{
+    color: #333333;
+    margin-bottom: 50px;
+    margin-left: 30px;
+    font-size: 48px;
+
+}
+
+.footer__text {
+    color: #333333;
+        margin-left: 30px;   
+}
+
+.nomer{
+    color: #333333;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+
+.email{
+    color: #333333;
+    margin-left: 30px;
+}
+
+.img__icon{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+    margin-left: 30px;
+}

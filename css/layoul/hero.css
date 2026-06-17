@@ -1,0 +1,34 @@
+.hero {
+  background-image: url(../../img/pk_pushin.png);
+  width: 100%;
+  height: 50dvh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.text__hero {
+  color: white;
+  text-align: left;
+}
+@media screen and (min-width: 744px) {
+  .hero {
+    height: 80dvh;
+  }
+
+  .text__hero{
+    font-size: 80px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .hero {
+    height: 93dvh;
+  }
+
+  .text__hero {
+    font-size: 90px;
+  }
+}

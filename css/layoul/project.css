@@ -1,0 +1,47 @@
+.project{
+    width: 100%;
+    padding: 80px 0;
+}
+
+.work{
+    font-size: 48px;
+    font-weight: 700;
+    color: grey;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.headline{
+    text-align: left;
+    text-align: center;
+}
+
+.work__img{
+    height: 500px;
+    width: 500px;
+    margin-bottom: 30px;
+    border: 1px solid black;
+}
+
+.work__box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+        display: flex;
+        flex-direction: column;
+
+}
+
+.work__img{
+    width: 100%;
+}
+
+@media screen and (min-width: 1280px) {
+    .work__box{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+}
